@@ -1,21 +1,24 @@
 ;;;  -*- lexical-binding: t; -*-
-;;; builtin-modes-setup.el -- Enable and disable some of the builtin modes
+;;; builtin-modes-setup.el -- (Dis/En)ablement of builtin modes
 ;;;
 
-(blink-cursor-mode 0)
-(setopt indent-tabs-mode nil)
-(menu-bar-mode 0)
-(scroll-bar-mode 0)
-(size-indication-mode 0)
-(tool-bar-mode 0)
-(tooltip-mode 0)
+(setopt
+ ;; Disable the following enabled-by-default modes:
+ blink-cursor-mode nil
+ global-auto-revert-mode nil
+ indent-tabs-mode nil
+ menu-bar-mode nil
+ scroll-bar-mode nil
+ size-indication-mode nil
+ tool-bar-mode nil
+ tooltip-mode nil
 
-(column-number-mode 1)
-(display-battery-mode 1)
-(electric-pair-mode 1)
-(global-auto-revert-mode 0)
-(global-goto-address-mode 1)
-(recentf-mode 1)
-(repeat-mode 1)
-(savehist-mode 1)
-(show-paren-mode 1)
+ ;; Enable the following disabled-by-default modes:
+ column-number-mode t
+ display-battery-mode t
+ electric-pair-mode t
+ global-goto-address-mode t
+ recentf-mode t
+ repeat-mode t
+ savehist-mode t
+ show-paren-mode t)
