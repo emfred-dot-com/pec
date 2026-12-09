@@ -2,6 +2,6 @@
 ;;; c-family-setup.el -- Configurations for C-like languages
 ;;;
 
-(add-hook 'c-mode-common-hook
-	  (=> (c-set-style "stroustrup")
+(add-hook 'c-ts-base-mode-hook
+	  (=> (c-ts-mode-set-style 'k&r)
 	      (filladapt-mode 1)))
